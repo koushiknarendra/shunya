@@ -44,7 +44,7 @@
             '<svg width="12" height="12" viewBox="0 0 12 12" fill="none"><path d="M1 1L11 11M11 1L1 11" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>' +
           '</button>' +
           '<div class="sh-exitpop-expert">' +
-            '<img class="sh-exitpop-avatar" src="image/ca-rinky-vishwakarma.webp" alt="CA Rinky Vishwakarma" width="76" height="76" loading="eager" decoding="async">' +
+            '<img class="sh-exitpop-avatar" src="/image/ca-rinky-vishwakarma.webp" alt="CA Rinky Vishwakarma" width="76" height="76" loading="eager" decoding="async">' +
             '<div class="sh-exitpop-expert-info">' +
               '<p class="sh-exitpop-expert-name">CA Rinky Vishwakarma</p>' +
               '<p class="sh-exitpop-expert-role">Chartered Accountant, Shunya</p>' +
@@ -122,7 +122,7 @@
       .then(function (res) {
         if (!res.ok) throw new Error('request failed');
         storageSet(localStorage, SUBMITTED_KEY, '1');
-        location.href = 'thank-you.html';
+        location.href = '/thank-you';
       })
       .catch(function () {
         submitBtn.disabled = false;
